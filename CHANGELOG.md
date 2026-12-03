@@ -9,6 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 [Unreleased]: https://github.com/Siteation/magento2-storeinfo-menus/compare/2.0.1...main
 
+### Added
+
+- An ACL resource `Siteation_StoreInfoMenus::config` ("Store Menus", under Stores > Settings > Configuration) now guards the Store Menus config section.
+  Admin roles that don't have full access need this resource granted to keep seeing the section.
+
 ## [2.0.1] - 2026-02-14
 
 [2.0.1]: https://github.com/Siteation/magento2-storeinfo-menus/compare/2.0.0...2.0.1
