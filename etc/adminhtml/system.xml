@@ -12,7 +12,7 @@
             translate="label">
             <label>Store Menus</label>
             <tab>siteation</tab>
-            <resource>Magento_Backend::store</resource>
+            <resource>Siteation_StoreInfoMenus::config</resource>
 
             <group id="about" translate="label" sortOrder="10" showInDefault="1" showInWebsite="1"
                 showInStore="1">
